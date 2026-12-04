@@ -2,8 +2,8 @@
 ## CampusFest – College Event Management Website
 
 ## Project Details
-- **Student Name:** R. Sri Chandra Sai Lakshmi
-- **Roll Number:** 26000124
+- **Student Name:** P Sireesha
+- **Roll Number:** 26000117
 - **Department:** CSE
 - **College:** NRI University
 
